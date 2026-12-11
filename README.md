@@ -1,4 +1,4 @@
-# FAYO Marketplace
+# FAYO Marketplace.
 This project is being developed in phases and the frontend foundation is now in place.
 
 ## Project structure
